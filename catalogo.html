@@ -17,6 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Kaushan+Script&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/catalogo.css">
+  <link rel="stylesheet" href="css/pedido.css">
 </head>
 <body>
   <header class="top">
@@ -39,7 +40,7 @@
       <div class="wrap">
         <p class="eyebrow">Vivero · Mariquita, Tolima</p>
         <h1>Catálogo de plantas</h1>
-        <p>Especies forestales y ornamentales. Busque por nombre común, nombre científico o uso; si no encuentra lo que necesita, pregúntenos.</p>
+        <p>Especies forestales y ornamentales. Busque lo que necesita, agréguelo a su lista con las cantidades y envíela por WhatsApp para recibir su cotización.</p>
       </div>
     </section>
     <section id="catalogo" class="section section--catalogo">
@@ -70,8 +71,27 @@
     </div>
   </footer>
 
+  <!-- Lista de pedido -->
+  <button id="pedido-btn" class="pedido-btn" type="button" aria-controls="pedido" aria-expanded="false" hidden>
+    Mi lista <span id="pedido-n" class="pedido-btn__n">0</span>
+  </button>
+  <aside id="pedido" class="pedido" aria-label="Mi lista de pedido" hidden>
+    <div class="pedido__cabeza">
+      <h2>Mi lista</h2>
+      <button class="pedido__cerrar" type="button">Cerrar</button>
+    </div>
+    <p class="pedido__ayuda">Ponga la cantidad de cada planta. Le respondemos con precio, disponibilidad y costo del envío.</p>
+    <ul id="pedido-items" class="pedido__items"></ul>
+    <label class="pedido__campo">Ciudad de entrega
+      <input id="pedido-ciudad" type="text" placeholder="Ej.: Ibagué, Tolima" autocomplete="address-level2">
+    </label>
+    <a id="pedido-enviar" class="btn btn--whatsapp btn--arrow" href="#" target="_blank" rel="noopener">Enviar lista por WhatsApp</a>
+    <button id="pedido-vaciar" class="link-btn pedido__vaciar" type="button">Vaciar lista</button>
+  </aside>
+
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/pedido.js"></script>
   <script src="js/catalogo.js"></script>
 </body>
 </html>

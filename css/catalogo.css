@@ -1,0 +1,49 @@
+/* Encabezado de la página del catálogo */
+.page-head { background: var(--verde-oscuro); color: #dfe9e1; padding: clamp(2.5rem, 7vw, 4rem) 0; }
+.page-head h1 { color: #fff; font-size: clamp(2rem, 5vw, 3rem); }
+.page-head p:last-child { max-width: 620px; margin: 0; }
+.section--catalogo { padding-top: 2rem; }
+
+/* Catálogo */
+.toolbar { display: grid; gap: 1rem; margin-bottom: 1.2rem; }
+.search input {
+  width: 100%; font: inherit; font-size: 1.05rem; padding: 1rem 1rem 1rem 3rem;
+  border: 0; border-bottom: 2px solid var(--verde-oscuro); border-radius: 0; background: var(--arena)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%231f4d36' stroke-width='2'%3E%3Ccircle cx='9' cy='9' r='6'/%3E%3Cpath d='m14 14 4 4'/%3E%3C/svg%3E") no-repeat 1rem center;
+}
+.search input:focus { outline: none; background-color: var(--hoja); border-bottom-color: var(--verde-claro); }
+.chips { display: flex; gap: .4rem; flex-wrap: wrap; }
+.chip {
+  font: inherit; font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em;
+  padding: .5rem .8rem; border: 1px solid var(--borde); border-radius: 0; background: #fff; color: var(--gris); cursor: pointer;
+}
+.chip:hover { border-color: var(--verde-oscuro); color: var(--verde-oscuro); }
+.chip.is-active { background: var(--verde-oscuro); border-color: var(--verde-oscuro); color: #fff; }
+.count { color: var(--gris); font-size: .85rem; margin: 0 0 .6rem; text-transform: uppercase; letter-spacing: .08em; }
+
+/* Lista tipo tabla: una fila por especie */
+.plantas { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--verde-oscuro); }
+.plantas__cabecera, .planta {
+  display: grid; grid-template-columns: 1.2fr 1.4fr 1.3fr .8fr minmax(10rem, auto); gap: 1rem; align-items: center; padding: .9rem .6rem;
+}
+.plantas__cabecera { font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--gris); padding-top: .7rem; padding-bottom: .7rem; }
+.planta { border-bottom: 1px solid var(--borde); transition: background .12s; }
+.planta:hover { background: var(--arena); }
+.planta__nombre { font-weight: 600; color: var(--verde-oscuro); }
+.planta__cientifico span:last-child { font-style: italic; }
+.planta__uso, .planta__bolsa { color: var(--gris); font-size: .93rem; }
+.planta__etiqueta { display: none; }
+.planta__acciones { display: flex; align-items: center; justify-content: flex-end; gap: .8rem; }
+.empty { padding: 2rem; text-align: center; background: var(--arena); }
+
+@media (max-width: 760px) {
+  .plantas__cabecera { display: none; }
+  .planta { grid-template-columns: 1fr 1fr; gap: .3rem 1rem; padding: 1rem .2rem; }
+  .planta__nombre { grid-column: 1 / -1; font-size: 1.05rem; }
+  .planta__cientifico { grid-column: 1 / -1; margin-bottom: .3rem; }
+  .planta__cientifico .planta__etiqueta { display: none; }
+  .planta__uso .planta__etiqueta, .planta__bolsa .planta__etiqueta {
+    display: block; font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--tierra);
+  }
+  .planta__acciones { grid-column: 1 / -1; justify-content: flex-start; margin-top: .4rem; }
+}

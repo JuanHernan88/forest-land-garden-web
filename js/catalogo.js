@@ -92,14 +92,6 @@
     acciones.className = "planta__acciones";
     // Otras partes de la página (ej. la lista de pedido) pueden agregar botones aquí.
     if (typeof FLG.accionesPlanta === "function") FLG.accionesPlanta(p, acciones);
-    var preguntar = document.createElement("a");
-    preguntar.className = "link-btn";
-    preguntar.textContent = "Preguntar";
-    preguntar.href = FLG.waLink("Hola, ¿tienen disponible " + p.nombre_comun +
-      (p.nombre_cientifico ? " (" + p.nombre_cientifico + ")" : "") + "?");
-    preguntar.target = "_blank";
-    preguntar.rel = "noopener";
-    acciones.appendChild(preguntar);
     li.appendChild(acciones);
     return li;
   }

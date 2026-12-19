@@ -15,6 +15,8 @@ js/main.js        Menú en celular y datos de contacto en la página
 css/catalogo.css  Estilos del catálogo
 js/catalogo.js    Lee la lista de plantas, buscador y filtro por uso
 data/plantas.csv  Lista de plantas del catálogo
+css/pedido.css    Estilos de la lista de pedido
+js/pedido.js      Lista de pedido con cantidades que se envía por WhatsApp
 img/              Logo (logo.svg, redibujado del letrero del vivero), íconos y fotos
 ```
 

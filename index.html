@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forest Land Garden | Vivero de plantas forestales y frutales en Mariquita, Tolima</title>
+  <meta name="description" content="Vivero mayorista en Mariquita, Tolima. Plantas forestales y frutales para fincas, proyectos de reforestación y otros viveros. Envíos a casi todo el país.">
+  <meta property="og:title" content="Forest Land Garden | Vivero forestal y frutal">
+  <meta property="og:description" content="Consulte nuestro catálogo de plantas forestales y frutales y haga su pedido por WhatsApp. Envíos a casi todo el país.">
+  <meta property="og:image" content="img/vivero-1.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="#inicio" class="brand" aria-label="Forest Land Garden, inicio">
+        <img src="img/favicon.svg" alt="" width="34" height="34">
+        <span>Forest Land Garden</span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+      <nav id="menu" class="nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-pedir">Cómo pedir</a>
+        <a href="#vivero">El vivero</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn--small" data-wa href="https://wa.me/573204974295" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="wrap hero__inner">
+        <p class="eyebrow">Vivero mayorista · Mariquita, Tolima</p>
+        <h1>Plantas forestales y frutales para sembrar en todo el país</h1>
+        <p class="hero__lead">Surtimos fincas, proyectos de reforestación y otros viveros. Busque en el catálogo lo que necesita y pídalo por WhatsApp; le enviamos su pedido a casi cualquier parte de Colombia.</p>
+        <div class="hero__cta">
+          <a href="#catalogo" class="btn">Ver catálogo</a>
+          <a href="https://wa.me/573204974295" data-wa class="btn btn--ghost" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="Lo que ofrecemos">
+      <div class="wrap facts__grid">
+        <div class="fact"><span class="fact__icon" aria-hidden="true">🌳</span><h3>Forestales y frutales</h3><p>Variedad de especies en un solo lugar.</p></div>
+        <div class="fact"><span class="fact__icon" aria-hidden="true">🚚</span><h3>Envíos nacionales</h3><p>Despachamos a casi todo el país.</p></div>
+        <div class="fact"><span class="fact__icon" aria-hidden="true">🏡</span><h3>Venta a viveros</h3><p>Precios para compras por cantidad.</p></div>
+        <div class="fact"><span class="fact__icon" aria-hidden="true">⭐</span><h3>5,0 en Google</h3><p>Así nos califican nuestros clientes.</p></div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Catálogo de plantas</h2>
+          <p>Busque por nombre común o científico. Agregue las plantas que le interesan a su lista y envíela por WhatsApp para recibir precio y disponibilidad.</p>
+        </div>
+
+        <div class="toolbar">
+          <label class="search">
+            <span class="visually-hidden">Buscar planta</span>
+            <input id="buscar" type="search" placeholder="Ej.: guayacán, aguacate, Cedrela…" autocomplete="off">
+          </label>
+          <div class="chips" role="group" aria-label="Filtrar por tipo" id="filtros">
+            <button class="chip is-active" data-cat="">Todas</button>
+            <button class="chip" data-cat="forestal">Forestales</button>
+            <button class="chip" data-cat="frutal">Frutales</button>
+          </div>
+        </div>
+
+        <p id="conteo" class="count" aria-live="polite"></p>
+        <ul id="lista" class="plants"></ul>
+        <p id="vacio" class="empty" hidden>No encontramos esa planta en el catálogo. <a data-wa-consulta href="#">Pregúntenos por WhatsApp</a>, puede que la tengamos.</p>
+      </div>
+    </section>
+
+    <section id="como-pedir" class="section section--alt">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Cómo hacer su pedido</h2>
+        </div>
+        <ol class="steps">
+          <li><h3>Arme su lista</h3><p>Busque las plantas en el catálogo y toque <strong>Agregar</strong> en cada una.</p></li>
+          <li><h3>Envíela por WhatsApp</h3><p>Ponga las cantidades y su ciudad. El mensaje sale listo para enviar.</p></li>
+          <li><h3>Reciba su cotización</h3><p>Le confirmamos precio, disponibilidad y costo del envío a su ciudad.</p></li>
+        </ol>
+        <p class="note">¿Prefiere llamar o visitarnos? Horario de atención: <span data-vivero="horario">Todos los días, de 7:00 a. m. a 6:30 p. m.</span></p>
+      </div>
+    </section>
+
+    <section id="vivero" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Así es el vivero</h2>
+          <p>Fotos del vivero publicadas en Google Maps.</p>
+        </div>
+        <div class="gallery">
+          <img src="img/vivero-1.jpg" alt="Plántulas de aguacate en bolsa listas para la venta" loading="lazy">
+          <img src="img/vivero-2.jpg" alt="Semillas de aguacate germinando en el vivero" loading="lazy">
+          <img src="img/vivero-3.jpg" alt="Aguacate Hass injertado con su etiqueta de variedad" loading="lazy">
+          <img src="img/vivero-4.jpg" alt="Plantas cargadas en un camión para envío" loading="lazy">
+          <img src="img/vivero-5.jpg" alt="Cultivo de plantas en el campo del vivero" loading="lazy">
+          <img src="img/vivero-6.jpg" alt="Plantas ornamentales en bolsa" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section--alt">
+      <div class="wrap contact">
+        <div class="contact__info">
+          <h2>Contacto</h2>
+          <ul class="contact__list">
+            <li><span aria-hidden="true">💬</span><div><strong>WhatsApp</strong><a data-wa href="https://wa.me/573204974295" target="_blank" rel="noopener" data-vivero="telefono">320 497 4295</a></div></li>
+            <li><span aria-hidden="true">📞</span><div><strong>Teléfono</strong><a data-tel href="tel:+573204974295" data-vivero="telefono">320 497 4295</a></div></li>
+            <li><span aria-hidden="true">📍</span><div><strong>Dirección</strong><span data-vivero="direccion">Vía 43, Mariquita, Tolima</span><a data-maps-dir href="#" target="_blank" rel="noopener">Cómo llegar</a></div></li>
+            <li><span aria-hidden="true">🕖</span><div><strong>Horario</strong><span data-vivero="horario">Todos los días, de 7:00 a. m. a 6:30 p. m.</span></div></li>
+            <li><span aria-hidden="true">📷</span><div><strong>Instagram</strong><a data-ig href="https://www.instagram.com/forestlandgarden/" target="_blank" rel="noopener">@forestlandgarden</a></div></li>
+          </ul>
+        </div>
+        <div class="contact__map">
+          <iframe title="Ubicación de Forest Land Garden en Google Maps" src="https://www.google.com/maps?q=5.1779715,-74.8935273&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>Forest Land Garden</strong> · Vivero de plantas forestales y frutales · Mariquita, Tolima</p>
+      <p class="footer__small">© <span id="anio">2026</span> Forest Land Garden</p>
+    </div>
+  </footer>
+
+  <!-- Lista de pedido -->
+  <button id="pedido-btn" class="cart-btn" hidden aria-controls="pedido">
+    Mi lista <span id="pedido-n" class="cart-btn__n">0</span>
+  </button>
+  <aside id="pedido" class="cart" aria-label="Mi lista de pedido" hidden>
+    <div class="cart__head">
+      <h2>Mi lista</h2>
+      <button class="cart__close" aria-label="Cerrar">✕</button>
+    </div>
+    <ul id="pedido-items" class="cart__items"></ul>
+    <label class="cart__field">Ciudad de entrega (opcional)
+      <input id="pedido-ciudad" type="text" placeholder="Ej.: Ibagué, Tolima">
+    </label>
+    <a id="pedido-enviar" class="btn btn--wa" href="#" target="_blank" rel="noopener">Enviar lista por WhatsApp</a>
+    <button id="pedido-vaciar" class="link-btn">Vaciar lista</button>
+  </aside>
+
+  <a class="wa-float" data-wa href="https://wa.me/573204974295" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

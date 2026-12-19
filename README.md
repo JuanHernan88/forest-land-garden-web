@@ -8,11 +8,32 @@ Es un sitio estático (HTML, CSS y JavaScript), sin compilación ni dependencias
 
 ```
 index.html        Página principal
+catalogo.html     Página del catálogo de plantas
 css/base.css      Estilos generales (colores, tipografía, encabezado, portada, pie)
 js/config.js      Datos de contacto del vivero y utilidades compartidas
 js/main.js        Menú en celular y datos de contacto en la página
+css/catalogo.css  Estilos del catálogo
+js/catalogo.js    Lee la lista de plantas, buscador y filtro por uso
+data/plantas.csv  Lista de plantas del catálogo
 img/              Logo (logo.svg, redibujado del letrero del vivero), íconos y fotos
 ```
+
+## Cómo actualizar la lista de plantas
+
+1. Abra `data/plantas.csv` en Excel o Google Sheets.
+2. Deje la primera fila (encabezados) y llene una planta por fila:
+
+   | Columna | Ejemplo |
+   |---|---|
+   | `nombre_comun` | Guayacán amarillo |
+   | `nombre_cientifico` | Handroanthus chrysanthus |
+   | `uso` | Maderable, Ornamental |
+   | `tamano_bolsa` | 15 x 20 cm |
+
+   Si una planta tiene varios usos, sepárelos con comas. Los botones de filtro por uso se arman solos a partir de esta columna.
+3. Guarde como CSV (sirve con coma o con punto y coma) y súbalo al repositorio.
+
+> Las plantas que trae ahora el archivo son **de ejemplo**: hay que reemplazarlas con la lista real del vivero.
 
 ## Cambiar datos de contacto
 
@@ -20,7 +41,7 @@ Todo está en `js/config.js`. El número de WhatsApp va en formato internacional
 
 ## Ver la página en su computador
 
-Abra la carpeta con un servidor local:
+El catálogo se carga desde el CSV, así que la página debe abrirse con un servidor local (con doble clic en `index.html` el catálogo no carga):
 
 - VS Code: extensión **Live Server** → clic derecho en `index.html` → *Open with Live Server*.
 - O en una terminal dentro de la carpeta: `python -m http.server 8000` y abrir http://localhost:8000

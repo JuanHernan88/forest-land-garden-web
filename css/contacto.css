@@ -1,0 +1,32 @@
+/* Cómo pedir */
+.pasos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; counter-reset: paso; border-top: 2px solid var(--verde-oscuro); }
+.pasos li { counter-increment: paso; padding: 1.4rem 1.4rem 1.4rem 0; border-right: 1px solid var(--borde); }
+.pasos li + li { padding-left: 1.4rem; }
+.pasos li:last-child { border-right: 0; }
+.pasos li::before { content: counter(paso, decimal-leading-zero); display: block; font-family: var(--titulos); font-size: 2rem; color: var(--tierra); line-height: 1; margin-bottom: .6rem; }
+.pasos p { margin: 0; color: var(--gris); }
+.pasos__cta { margin-top: 2rem; }
+
+/* Contacto */
+.contacto h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); }
+.contacto > div > p { color: var(--gris); margin: 0; }
+.contacto { display: grid; grid-template-columns: 1fr 1.25fr; gap: 3rem; align-items: start; }
+.contacto__lista { list-style: none; padding: 0; margin: 1.5rem 0 0; border-top: 2px solid var(--verde-oscuro); }
+.contacto__lista li { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--borde); align-items: baseline; }
+.contacto__etiqueta { font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--tierra); }
+.contacto__valor { display: flex; flex-direction: column; gap: .2rem; font-size: 1.05rem; }
+.contacto__valor a { color: var(--verde-oscuro); font-weight: 600; text-decoration: none; }
+.contacto__valor a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.contacto__valor .link-btn { font-size: .85rem; }
+.contacto__mapa { position: relative; }
+.contacto__mapa::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; background: var(--verde-claro); z-index: 0; }
+.contacto__mapa iframe { position: relative; z-index: 1; display: block; width: 100%; height: 420px; border: 0; }
+
+@media (max-width: 860px) {
+  .pasos { grid-template-columns: 1fr; }
+  .pasos li, .pasos li + li { padding: 1.2rem 0; border-right: 0; border-bottom: 1px solid var(--borde); }
+  .contacto { grid-template-columns: 1fr; gap: 2.5rem; }
+  .contacto__lista li { grid-template-columns: 1fr; gap: .3rem; }
+  .contacto__mapa { margin-right: 14px; }
+  .contacto__mapa iframe { height: 320px; }
+}

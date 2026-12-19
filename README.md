@@ -11,7 +11,7 @@ index.html        Página principal
 css/base.css      Estilos generales (colores, tipografía, encabezado, portada, pie)
 js/config.js      Datos de contacto del vivero y utilidades compartidas
 js/main.js        Menú en celular y datos de contacto en la página
-img/              Logo y fotos
+img/              Logo (logo.svg, redibujado del letrero del vivero), íconos y fotos
 ```
 
 ## Cambiar datos de contacto

@@ -53,7 +53,10 @@ h3 { font-family: inherit; font-size: 1.05rem; font-weight: 600; }
 /* Encabezado */
 .top { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.95); backdrop-filter: blur(6px); border-bottom: 1px solid var(--borde); }
 .top__inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--verde-oscuro); font-family: var(--titulos); font-weight: 700; font-size: 1.2rem; }
+.brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; }
+.brand__logo { width: 48px; height: 48px; }
+.brand__text { display: flex; flex-direction: column; line-height: 1; font-family: "Kaushan Script", cursive; font-size: 1.45rem; color: #1b2a3a; }
+.brand__text small { font-family: "Inter", sans-serif; font-weight: 700; font-size: .62rem; letter-spacing: .32em; text-transform: uppercase; color: var(--verde); margin-bottom: .2rem; }
 .nav { display: flex; align-items: center; gap: 1.4rem; }
 .nav a:not(.btn) { color: var(--texto); text-decoration: none; font-weight: 500; }
 .nav a:not(.btn):hover { color: var(--verde); }

@@ -18,6 +18,9 @@ data/plantas.csv  Lista de plantas del catálogo
 css/pedido.css    Estilos de la lista de pedido
 js/pedido.js      Lista de pedido con cantidades que se envía por WhatsApp
 css/contacto.css  Estilos de "Cómo pedir" y Contacto (con el mapa de Google Maps)
+css/galeria.css   Estilos de la galería de fotos y el visor
+js/galeria.js     Visor de fotos en grande
+img/galeria/      Fotos del vivero (tomadas de su ficha de Google Maps, con autorización del dueño)
 img/              Logo (logo.svg, redibujado del letrero del vivero), íconos y fotos
 ```
 
@@ -37,6 +40,10 @@ img/              Logo (logo.svg, redibujado del letrero del vivero), íconos y 
 3. Guarde como CSV (sirve con coma o con punto y coma) y súbalo al repositorio.
 
 > Las plantas que trae ahora el archivo son **de ejemplo**: hay que reemplazarlas con la lista real del vivero.
+
+## Cambiar las fotos de la galería
+
+Copie las fotos en `img/galeria/` y agregue o cambie los `<button class="galeria__item">` en la sección `#vivero` de `index.html`. La primera foto (con `galeria__item--grande`) sale más grande; use una foto horizontal y de buena resolución.
 
 ## Cambiar datos de contacto
 

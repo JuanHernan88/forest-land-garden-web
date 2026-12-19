@@ -17,6 +17,7 @@ js/catalogo.js    Lee la lista de plantas, buscador y filtro por uso
 data/plantas.csv  Lista de plantas del catálogo
 css/pedido.css    Estilos de la lista de pedido
 js/pedido.js      Lista de pedido con cantidades que se envía por WhatsApp
+css/contacto.css  Estilos de "Cómo pedir" y Contacto (con el mapa de Google Maps)
 img/              Logo (logo.svg, redibujado del letrero del vivero), íconos y fotos
 ```
 

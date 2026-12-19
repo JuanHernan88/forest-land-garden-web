@@ -17,6 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Kaushan+Script&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/contacto.css">
+  <link rel="stylesheet" href="css/galeria.css">
 </head>
 <body>
   <header class="top">
@@ -28,6 +29,7 @@
       <nav id="menu" class="nav">
         <a href="catalogo.html">Catálogo</a>
         <a href="#como-pedir">Cómo pedir</a>
+        <a href="#vivero">El vivero</a>
         <a href="#contacto">Contacto</a>
       </nav>
       <a class="wa-top" data-wa href="https://wa.me/573204974295" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" title="Escribir por WhatsApp"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
@@ -71,6 +73,26 @@
       </div>
     </section>
 
+    <section id="vivero" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Así es el vivero</h2>
+          <p>Un vistazo a lo que producimos en Mariquita: plántulas, ornamentales y despachos listos para salir.</p>
+        </div>
+        <div class="galeria">
+          <button type="button" class="galeria__item galeria__item--grande"><img src="img/galeria/plantulas-aguacate.jpg" alt="Plántulas de aguacate en bolsa" loading="lazy"></button>
+          <button type="button" class="galeria__item"><img src="img/galeria/aguacate-hass-injertado.jpg" alt="Aguacate Hass injertado con su etiqueta" loading="lazy"></button>
+          <button type="button" class="galeria__item"><img src="img/galeria/semillas-germinando.jpg" alt="Semillas germinando en el vivero" loading="lazy"></button>
+          <button type="button" class="galeria__item"><img src="img/galeria/ave-del-paraiso.jpg" alt="Plantas ornamentales de hojas grandes en bolsa" loading="lazy"></button>
+          <button type="button" class="galeria__item"><img src="img/galeria/despacho-camion.jpg" alt="Plantas cargadas en camión para despacho" loading="lazy"></button>
+          <button type="button" class="galeria__item"><img src="img/galeria/calathea.jpg" alt="Calatheas en bolsa" loading="lazy"></button>
+          <button type="button" class="galeria__item"><img src="img/galeria/anturio.jpg" alt="Anturio en bolsa" loading="lazy"></button>
+          <button type="button" class="galeria__item"><img src="img/galeria/kalanchoe.jpg" alt="Kalanchoe en flor" loading="lazy"></button>
+          <button type="button" class="galeria__item"><img src="img/galeria/mussaenda.jpg" alt="Arbustos ornamentales de hojas blancas" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
     <section id="contacto" class="section">
       <div class="wrap contacto">
         <div>
@@ -98,7 +120,20 @@
     </div>
   </footer>
 
+  <dialog id="visor" class="visor" aria-label="Foto del vivero">
+    <img class="visor__foto" src="" alt="">
+    <div class="visor__pie">
+      <span class="visor__texto"></span>
+      <div class="visor__controles">
+        <button type="button" class="visor__btn" data-anterior>&larr; Anterior</button>
+        <button type="button" class="visor__btn" data-siguiente>Siguiente &rarr;</button>
+        <button type="button" class="visor__btn" data-cerrar>Cerrar</button>
+      </div>
+    </div>
+  </dialog>
+
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/galeria.js"></script>
 </body>
 </html>
